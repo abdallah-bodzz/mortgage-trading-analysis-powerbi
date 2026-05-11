@@ -21,6 +21,9 @@ A mortgage originator needs to sell a pool of closed loans to free up capital. A
 ## Dashboard Pages
 
 ### Page 1 — Loan Pipeline & Trade Status
+
+![Loan Status](screenshots/loan-status.png)
+
 - Full loan detail table: balance, payment dates, principal balance, and trade status
 - Status slicer filters across: Closed - Ready to Trade, In Audit, Needs Audit, File Sent to Custodian, Audit Complete
 - Total current balance: **$1,519,020,351** | Total principal balance: **$1,516,128,728**
@@ -32,6 +35,9 @@ A mortgage originator needs to sell a pool of closed loans to free up capital. A
   - Needs Audit: remainder
 
 ### Page 2 — Trade Analysis Details
+
+![Trade Analysis](screenshots/trade-analysis.png)
+
 - Loan-level table with UMBS price, counterparty, market price, benchmark test result, trade amount, and trade premium
 - Key metrics:
   - Average Price: **102.50**
@@ -42,6 +48,9 @@ A mortgage originator needs to sell a pool of closed loans to free up capital. A
 - All shown counterparties: `storgan_manley`, `pj_logan`, `bank_of_americans`
 
 ### Page 3 — Counterparty Execution Summary
+
+![Trade Execution](screenshots/trade-execution.png)
+
 - Bar chart: Trade Amount by Counterparty
   - storgan_manley: **$143M** (largest)
   - bank_of_americans: **$97M**
@@ -59,13 +68,18 @@ A mortgage originator needs to sell a pool of closed loans to free up capital. A
 
 - Market share stacked bar: storgan_manley leads at **40.78%** of trade premium
 
-
 ### Page 4 — Loan Audit Timeline
+
+![Loan Balances](screenshots/loan-balances.png)
+
 - Detail table per loan: closing date, in-audit date, audit complete date
 - Sample entries confirm typical audit cycle of ~2–3 weeks from closing to audit completion
 - Loans still in audit (no audit_complete date) clearly visible for follow-up
 
 ### Page 5 — Pricing Recommendation & Key Influencers
+
+![Profile Analysis](screenshots/profile-analysis.png)
+
 KPI cards across the top:
 
 | Metric | Value |
@@ -82,6 +96,7 @@ KPI cards across the top:
   - Borrowers with FICO > 760 generate margins **72 bps higher** — lower their price to stay competitive
   - Borrowers with FICO ≤ 711 are priced **85 bps lower** — raise pricing to correct the margin gap
   - Conclusion: implement tiered pricing bands by credit score; fee decreases as FICO increases
+
 ---
 
 ## Data Model & DAX Highlights
@@ -98,11 +113,25 @@ KPI cards across the top:
 
 ```
 ├── Mortgage_Trading_Analysis.pbix
+├── Mortgage_Trading_Analysis.pdf
 ├── README.md
+├── .gitignore
 ├── certificate/
-│   └── mortgage_trading_powerbi_certificate.pdf
+│   └── certificate.pdf
 ├── datasets/
+│   ├── loan_balances.xlsx
+│   ├── loan_bids.xlsx
+│   ├── loan_data.xlsx
+│   ├── loan_status.xlsx
+│   ├── target_profit.xlsx
+│   ├── umbs_prices.xlsx
+│   └── Metadata - Case study_ Mortgage Trading Analysis in Power BI.pdf
 └── screenshots/
+    ├── loan-status.png
+    ├── trade-analysis.png
+    ├── trade-execution.png
+    ├── loan-balances.png
+    └── profile-analysis.png
 ```
 
 ---
